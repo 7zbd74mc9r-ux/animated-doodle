@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)file:///D:/deepseek_html_20260531_36ad3b.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>王者荣耀 · 大乔：你的传送门，通向哪座城？</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a1020;
+            font-family: 'PingFang SC', 'Helvetica Neue', Helvetica, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* 手机容器 */
+        .phone-wrap {
+            max-width: 450px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #0e1628 0%, #060a16 100%);
+            min-height: 100vh;
+            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 普通滚动，无 snap */
+        .scroll-container {
+            width: 100%;
+            min-height: 100vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+
+        .page {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 24px 60px 24px;
+            position: relative;
+            border-bottom: 1px solid rgba(100, 180, 250, 0.2);
+        }
+
+        /* 品牌页 */
+        .page-brand { 
+            background: radial-gradient(circle at 30% 20%, #1a1a2e, #0a0a1a);
+        }
+        
+        /* 大乔主题背景 */
+        .page-1 { background: radial-gradient(circle at 30% 20%, #14203a, #0a0f1c); }
+        .page-2 { background: linear-gradient(135deg, #0f1a2e, #0b1020); }
+        .page-3 { background: linear-gradient(45deg, #0d1628, #070c18); }
+        .page-4 { background: #091020; }
+        .page-5 { background: #060d1a; }
+        .page-6 { background: #030814; }
+
+        /* 卡片样式 */
+        .card {
+            background: rgba(30, 45, 75, 0.7);
+            backdrop-filter: blur(14px);
+            border-radius: 48px 32px 48px 32px;
+            padding: 28px 22px;
+            width: 100%;
+            border: 1px solid rgba(100, 200, 255, 0.5);
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.5);
+        }
+
+        .card-brand {
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 215, 0, 0.5);
+        }
+
+        .brand-title {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #F5D742, #E6B422);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #7BC8FF, #3C9EFF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #AAD4FF;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .hero-badge {
+            display: block;
+            background: rgba(60, 110, 158, 0.2);
+            border-left: 4px solid #5BB0FF;
+            padding: 10px 16px;
+            border-radius: 40px;
+            color: #C5E5FF;
+            font-weight: 500;
+            margin: 12px 0;
+            width: 100%;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #6BC0FF;
+        }
+
+        .btn {
+            background: linear-gradient(95deg, #3C9EFF, #1E6BCF);
+            border: none;
+            padding: 14px 24px;
+            border-radius: 44px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: white;
+            margin-top: 24px;
+            cursor: pointer;
+            text-align: center;
+            width: 85%;
+            font-family: inherit;
+            transition: transform 0.05s;
+        }
+        
+        .btn-brand {
+            background: linear-gradient(95deg, #E6B422, #CA950F);
+            color: #1C1F2A;
+        }
+        
+        .btn:active {
+            transform: scale(0.97);
+        }
+
+        .word-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin: 24px 0;
+        }
+        
+        .cloud-item {
+            background: rgba(80, 160, 255, 0.2);
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #BCE0FF;
+            border: 0.5px solid #5BB0FF;
+        }
+
+        .share-poster {
+            background: #16243C;
+            border-radius: 28px;
+            padding: 20px;
+            width: 100%;
+            text-align: center;
+            margin-top: 20px;
+            border: 1px solid #3C9EFF;
+            cursor: pointer;
+        }
+
+        footer {
+            font-size: 0.7rem;
+            text-align: center;
+            color: #6C86A8;
+            margin-top: 30px;
+        }
+
+        .desc-text {
+            color: #E6D5A8;
+            line-height: 1.7;
+            text-align: left;
+            margin: 12px 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 480px) {
+            .page { padding: 40px 18px 50px 18px; }
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="phone-wrap">
+    <div class="scroll-container" id="scrollContainer">
+        
+        <!-- 第1页：王者荣耀品牌介绍 -->
+        <div class="page page-brand" id="brandPage">
+            <div class="card card-brand" style="text-align: center;">
+                <div style="font-size: 3rem;">🏆⚔️🎮</div>
+                <div class="brand-title">王者荣耀</div>
+                <div style="font-size: 0.85rem; color: #E6D5A8; margin-bottom: 12px;">5v5公平对战手游 · 全球超2亿玩家的峡谷热爱</div>
+                <div style="height: 2px; width: 60px; background: #F5BC2C; margin: 0 auto 16px;"></div>
+                <p class="desc-text">《王者荣耀》是腾讯天美工作室群研发的一款多人在线战术竞技手游，于2015年11月26日正式公测。</p>
+                <p class="desc-text">游戏中拥有<span style="color:#F5D742; font-weight: bold;">100+位风格各异的英雄</span>，涵盖坦克、战士、刺客、法师、射手、辅助六大职业。玩家通过5v5王者峡谷、深渊大乱斗等模式展开公平竞技。</p>
+                <p class="desc-text">⭐ <strong>全球用户超2亿</strong>，日活跃用户峰值突破<span style="color:#F5D742; font-weight: bold;">1亿</span>，是当下最受欢迎的移动电竞项目之一。</p>
+                <p class="desc-text">在这里，每个人都能找到属于自己的本命英雄，书写独特的峡谷传说。</p>
+                <button class="btn btn-brand" id="startBrandBtn">🎮 进入峡谷 → 寻找我的本命英雄</button>
+                <footer>腾讯天美工作室群 · 5v5公平对战手游</footer>
+            </div>
+        </div>
+
+        <!-- 第2页：大乔封面 -->
+        <div class="page page-1" id="page1">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem;">🌊🌀🐟</div>
+                <h1>你的传送门，<br>通向哪座城？</h1>
+                <div style="height: 2px; width: 70px; background: #5BB0FF; margin: 16px auto;"></div>
+                <p style="color: #AAC9FF; margin-top: 8px;">大乔 · 召唤师羁绊报告</p>
+                <p style="color: #7B9FCC; font-size: 0.8rem;">与你相伴的每一程，峡谷都记得</p>
+                <button class="btn" id="startBtn">开启传送门 →</button>
+                <footer>授权登录，获取你的专属羁绊数据</footer>
+            </div>
+        </div>
+
+        <!-- 第3页：羁绊档案 -->
+        <div class="page page-2" id="page2">
+            <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
+                    <span class="hero-badge" style="width: auto; display: inline-block;">🏮 沧海之曜 · 大乔</span>
+                    <span style="color:#6BC0FF;">羁绊 · S33赛季</span>
+                </div>
+                <div style="margin: 16px 0; text-align: center;">
+                    <div style="font-size: 2.5rem;">🐚 大乔 · 沧海之曜</div>
+                    <div style="margin: 8px 0;">
+                        <span style="background:#1F3A5F; padding:6px 16px; border-radius:30px; font-size:0.8rem;">游走 40段 | 省标大乔</span>
+                    </div>
+                </div>
+                <div class="hero-badge">🌊 你第一次使用大乔的时间：<strong>2018年6月12日</strong></div>
+                <div class="hero-badge">🎀 你的大乔皮肤收藏：<strong>【猫狗日记】·【白鹤梁神女】·【挚爱童话】</strong></div>
+                <div class="hero-badge">🧭 你的大乔称号：<strong>团战发动机 / 电梯指挥家 / 温柔河道神</strong></div>
+                <button class="btn nextBtn" data-next="page3">下一页，回顾传送名场面 →</button>
+            </div>
+        </div>
+
+        <!-- 第4页：名场面 -->
+        <div class="page page-3" id="page3">
+            <div class="card">
+                <h2>🌀 绝地传送 · 名场面</h2>
+                <div class="hero-badge">⏱️ 极限救援：你曾在<strong>0.5秒内</strong>开启大招，救下<strong>4名残血队友</strong></div>
+                <div class="hero-badge">🏠 二技能回城次数：<strong>2,847次</strong> · 成功率91%</div>
+                <div class="hero-badge">🤝 最经典的电梯组合：<strong>大乔 + 老夫子 / 大乔 + 公孙离</strong></div>
+                <div class="hero-badge">⚡ 沉默/击退打断敌方技能：<strong>1,203次</strong> 关键控制</div>
+                <div style="background:#0F1F33; border-radius: 24px; padding: 12px; margin-top: 8px;">
+                    <p style="color:#B8D8FF;">✨ “那波龙王团，你的大招令五人瞬间集结，逆转战局——峡谷最强指挥官”</p>
+                </div>
+                <button class="btn nextBtn" data-next="page4">原来我是这样的“乔妹” →</button>
+            </div>
+        </div>
+
+        <!-- 第5页：关键词 -->
+        <div class="page page-4" id="page4">
+            <div class="card">
+                <h2>🏷️ 大乔召唤师 · 关键词</h2>
+                <div class="word-cloud">
+                    <span class="cloud-item">#无声指挥家</span>
+                    <span class="cloud-item">#电梯女神</span>
+                    <span class="cloud-item">#团战粘合剂</span>
+                    <span class="cloud-item">#逆风希望</span>
+                    <span class="cloud-item">#温柔河道</span>
+                    <span class="cloud-item">#神级预判</span>
+                </div>
+                <div class="hero-badge" style="background: #1E3452; text-align: center;">📢 你的大招每场平均集结队友 <span class="stat-number">5.2</span> 次，高于全区<strong>88%</strong>玩家</div>
+                <div class="hero-badge" style="background: #1E3452; margin-top: 8px;">🛡️ “温柔守护者” — 一三技能帮助队友脱离追击累计 <strong>1,946次</strong></div>
+                <button class="btn nextBtn" data-next="page5">生成我的大乔关键词海报 →</button>
+            </div>
+        </div>
+
+        <!-- 第6页：致敬时光 -->
+        <div class="page page-5" id="page5">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem;">🌊✨⚓</div>
+                <h2>致敬与大乔并肩的时光</h2>
+                <div style="margin: 16px 0; text-align: left;">
+                    <div class="hero-badge">⚔️ 你与大乔并肩作战：<strong>1,247 场</strong></div>
+                    <div class="hero-badge">🏆 大乔为你带来的胜率：<strong>56.8%</strong> (超过全区87%大乔玩家)</div>
+                    <div class="hero-badge">🌟 你在大乔陪伴下，从 <strong>黄金 → 荣耀王者</strong></div>
+                    <div class="hero-badge">💖 大乔助你获得MVP次数：<strong>238 次</strong></div>
+                </div>
+                <p style="color: #7BC8FF; font-style: italic;">“守望着天空，大海，和你的回忆。”</p>
+                <button class="btn" id="rewardBtn">🎁 领取大乔专属表情包+皮肤碎片</button>
+                <button class="btn nextBtn" data-next="page6" style="background: #2E4A74; margin-top: 12px;">📤 分享我的传送报告 →</button>
+            </div>
+        </div>
+
+        <!-- 第7页：分享海报 -->
+        <div class="page page-6" id="page6">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2.5rem;">🌊🐟</div>
+                <h2>你的大乔 · 羁绊海报</h2>
+                <div class="share-poster" id="posterPreview">
+                    <div style="font-weight: bold; font-size: 1.2rem; color:#8BCEFF;">🏮 沧海之曜 · 无声指挥家</div>
+                    <div style="margin: 6px 0;">大乔 · 游走40段 | 省标召唤师</div>
+                    <div>🚀 集结队友场均5.2次  |  救援回城2847次</div>
+                    <div>✨ 胜率56.8% · 峡谷电梯传说</div>
+                    <div style="margin-top: 10px; font-size: 11px; color:#95b8da;">“通往完美的传送门，由你开启”</div>
+                </div>
+                <p style="margin: 14px 0; color: #BCE0FF;">点击海报保存，分享你的传送荣光</p>
+                <button class="btn" id="resetBtn" style="background: #2F4F6F;">🌊 重新开启传送门</button>
+                <footer>大乔 · 所有相遇都是久别重逢</footer>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // 跳转到指定页面
+    function scrollToPage(pageId) {
+        const target = document.getElementById(pageId);
+        if(target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    }
+
+    // 品牌页 -> 大乔封面
+    const startBrandBtn = document.getElementById('startBrandBtn');
+    if(startBrandBtn) {
+        startBrandBtn.addEventListener('click', function() {
+            scrollToPage('page1');
+        });
+    }
+
+    // 大乔封面 -> 羁绊档案
+    const startBtn = document.getElementById('startBtn');
+    if(startBtn) {
+        startBtn.addEventListener('click', function() {
+            scrollToPage('page2');
+        });
+    }
+
+    // 所有下一页按钮
+    const nextBtns = document.querySelectorAll('.nextBtn');
+    nextBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var targetId = btn.getAttribute('data-next');
+            if(targetId) {
+                scrollToPage(targetId);
+            }
+        });
+    });
+
+    // 领取奖励
+    const rewardBtn = document.getElementById('rewardBtn');
+    if(rewardBtn) {
+        rewardBtn.addEventListener('click', function() {
+            alert('🎁 恭喜召唤师！获得：大乔「猫狗日记」表情包*1 + 皮肤碎片*5 (请在游戏内邮件查收)');
+        });
+    }
+
+    // 重置回到品牌页
+    const resetBtn = document.getElementById('resetBtn');
+    if(resetBtn) {
+        resetBtn.addEventListener('click', function() {
+            scrollToPage('brandPage');
+        });
+    }
+
+    // 海报点击提示
+    const posterDiv = document.getElementById('posterPreview');
+    if(posterDiv) {
+        posterDiv.addEventListener('click', function() {
+            alert('📸 「守望着天空，大海，和你的回忆」—— 长按海报即可保存图片分享到朋友圈');
+        });
+    }
+</script>
+
+</body></html>
